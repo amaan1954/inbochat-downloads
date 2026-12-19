@@ -1,0 +1,11 @@
+{
+  "latestVersion": "1.0.2",
+  "versionCode": 3,
+  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.2/InboChat-v1.0.2.apk",
+  "releaseNotes": [
+    "New home-screen icon with the official InboChat logo",
+    "InboChat now tells you in the app when a new version is ready"
+  ],
+  "sha256": "e7c9af335cdec39504d20db98150b889371bbfa1681b6e4b72f76adb5ab9919d",
+  "minimumSupportedVersion": "1.0.0"
+}
