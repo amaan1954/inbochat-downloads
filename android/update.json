@@ -1,11 +1,13 @@
 {
-  "latestVersion": "1.0.2",
-  "versionCode": 3,
-  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.2/InboChat-v1.0.2.apk",
+  "latestVersion": "1.0.3",
+  "versionCode": 4,
+  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.3/InboChat-v1.0.3.apk",
   "releaseNotes": [
-    "New home-screen icon with the official InboChat logo",
-    "InboChat now tells you in the app when a new version is ready"
+    "A cleaner, calmer look with bigger icons and text",
+    "Chats you've opened before now show instantly",
+    "Long-press a message for Reply, Copy and more",
+    "Fixed: conversations sometimes failed to load after reopening the app"
   ],
-  "sha256": "e7c9af335cdec39504d20db98150b889371bbfa1681b6e4b72f76adb5ab9919d",
-  "minimumSupportedVersion": "1.0.0"
+  "sha256": "df5510a512dcf9319ab885de213cc0ef13c8fdb88221bfe60622a32afcbe8b44",
+  "minimumSupportedVersion": "1.0.3"
 }
