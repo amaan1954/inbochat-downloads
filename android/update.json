@@ -1,13 +1,12 @@
 {
-  "latestVersion": "1.0.3",
-  "versionCode": 4,
-  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.3/InboChat-v1.0.3.apk",
+  "latestVersion": "1.0.4",
+  "versionCode": 5,
+  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.4/InboChat-v1.0.4.apk",
   "releaseNotes": [
-    "A cleaner, calmer look with bigger icons and text",
-    "Chats you've opened before now show instantly",
-    "Long-press a message for Reply, Copy and more",
-    "Fixed: conversations sometimes failed to load after reopening the app"
+    "Voice messages now work on Android",
+    "InboChat asks for notifications and microphone access when you first open it",
+    "Turn permissions on or off any time in Settings, Notifications"
   ],
-  "sha256": "df5510a512dcf9319ab885de213cc0ef13c8fdb88221bfe60622a32afcbe8b44",
-  "minimumSupportedVersion": "1.0.3"
+  "sha256": "6aeef804c9bace872e2993f9584e19e1c8c9ebcc311280ecaafee3fd22d25a1f",
+  "minimumSupportedVersion": "1.0.4"
 }
