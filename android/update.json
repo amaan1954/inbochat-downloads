@@ -1,13 +1,10 @@
 {
-  "latestVersion": "1.0.5",
-  "versionCode": 6,
-  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.5/InboChat-v1.0.5.apk",
+  "latestVersion": "1.0.6",
+  "versionCode": 7,
+  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.6/InboChat-v1.0.6.apk",
   "releaseNotes": [
-    "Most future updates arrive inside the app, with nothing to download or install",
-    "The return key adds a new line, and the message box grows as you write",
-    "New look for photos, voice messages, videos and documents",
-    "More reliable document sending"
+    "Updates now download and install right inside InboChat, without opening the browser"
   ],
-  "sha256": "41ea997506e28d5aee271cbb16c161fb0c8074dc78930cd498657b888f2e0ea0",
-  "minimumSupportedVersion": "1.0.5"
+  "sha256": "a30be8f5c981c098b10bfa605b7cba2a20e3bb8d7888e3f61d3f4fbb7130c80a",
+  "minimumSupportedVersion": "1.0.6"
 }
