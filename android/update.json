@@ -1,12 +1,13 @@
 {
-  "latestVersion": "1.0.4",
-  "versionCode": 5,
-  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.4/InboChat-v1.0.4.apk",
+  "latestVersion": "1.0.5",
+  "versionCode": 6,
+  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.5/InboChat-v1.0.5.apk",
   "releaseNotes": [
-    "Voice messages now work on Android",
-    "InboChat asks for notifications and microphone access when you first open it",
-    "Turn permissions on or off any time in Settings, Notifications"
+    "Most future updates arrive inside the app, with nothing to download or install",
+    "The return key adds a new line, and the message box grows as you write",
+    "New look for photos, voice messages, videos and documents",
+    "More reliable document sending"
   ],
-  "sha256": "6aeef804c9bace872e2993f9584e19e1c8c9ebcc311280ecaafee3fd22d25a1f",
-  "minimumSupportedVersion": "1.0.4"
+  "sha256": "41ea997506e28d5aee271cbb16c161fb0c8074dc78930cd498657b888f2e0ea0",
+  "minimumSupportedVersion": "1.0.5"
 }
