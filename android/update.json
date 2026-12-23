@@ -6,5 +6,12 @@
     "Updates now download and install right inside InboChat, without opening the browser"
   ],
   "sha256": "a30be8f5c981c098b10bfa605b7cba2a20e3bb8d7888e3f61d3f4fbb7130c80a",
-  "minimumSupportedVersion": "1.0.6"
+  "minimumSupportedVersion": "1.0.6",
+  "web": {
+    "version": "1.0.6-1",
+    "url": "https://github.com/amaan1954/inbochat-downloads/releases/download/web-1.0.6-1/inbochat-web-1.0.6-1.zip",
+    "sha256": "b7a18a446a8b673cfe9a35f00d1922dd4c2df30cf1028c1c4e52628a31b50263",
+    "minVersionCode": 7,
+    "sig": "VS8F1yz+AftmRflBg/Fdk5g8TTHPqEQfBJpmVWDewYAWsGD5KEMQGfwlU1l0TiK9x/pEBCc/g81U0dL4XmhQCA=="
+  }
 }
