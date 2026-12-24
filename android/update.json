@@ -9,10 +9,10 @@
   "sha256": "a94c3eb372e6b4aeef6a263745241767df1286dcd453428551a24c29c50116d0",
   "minimumSupportedVersion": "1.0.7",
   "web": {
-    "version": "1.0.7-1",
-    "url": "https://github.com/amaan1954/inbochat-downloads/releases/download/web-1.0.7-1/inbochat-web-1.0.7-1.zip",
-    "sha256": "25eaa53e9c706fc81b2789436e30faf2190f0c58ec6272e0d5a3c1c68ea25ba9",
+    "version": "1.0.7-2",
+    "url": "https://github.com/amaan1954/inbochat-downloads/releases/download/web-1.0.7-2/inbochat-web-1.0.7-2.zip",
+    "sha256": "49b42fa3365256e42bd01be0eda855d1580c59204538eab85e76367255f72d98",
     "minVersionCode": 8,
-    "sig": "3qr32wuwHoQLgQpKvEPBkcpgI95QDRIjZ5J9cLZDchVkcSjHrOfAZgxioF3GX5koQ96LZ1cNCg+l9WW2k73CAA=="
+    "sig": "+rQqoj4GPaKBXC46eYNeRWn54NaetZpw2AiZZVfAAKAce7dG5WxcbOeCp9OPgX5RIZHYCvv5GAWX+jkcbyAoCg=="
   }
 }
