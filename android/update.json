@@ -1,12 +1,13 @@
 {
-  "latestVersion": "1.0.6",
-  "versionCode": 7,
-  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.6/InboChat-v1.0.6.apk",
+  "latestVersion": "1.0.7",
+  "versionCode": 8,
+  "downloadUrl": "https://github.com/amaan1954/inbochat-downloads/releases/download/v1.0.7/InboChat-v1.0.7.apk",
   "releaseNotes": [
-    "Updates now download and install right inside InboChat, without opening the browser"
+    "New messages now pop up on your phone, even when InboChat is closed",
+    "Work status on your files, a Projects page, text formatting and new colours"
   ],
-  "sha256": "a30be8f5c981c098b10bfa605b7cba2a20e3bb8d7888e3f61d3f4fbb7130c80a",
-  "minimumSupportedVersion": "1.0.6",
+  "sha256": "a94c3eb372e6b4aeef6a263745241767df1286dcd453428551a24c29c50116d0",
+  "minimumSupportedVersion": "1.0.7",
   "web": {
     "version": "1.0.6-7",
     "url": "https://github.com/amaan1954/inbochat-downloads/releases/download/web-1.0.6-7/inbochat-web-1.0.6-7.zip",
